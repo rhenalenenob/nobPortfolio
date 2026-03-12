@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- INTRO SCREEN -->
+<div id="intro">
+<h1 class="intro-text">WELCOME TO MY PORTFOLIO. </h1>
+</div>
+
+<nav>
+<button onclick="showSection('home')">Home</button>
+<button onclick="showSection('projects')">My Projects</button>
+<button onclick="showSection('about')">About Me</button>
+<button onclick="showSection('contact')">Contacts</button>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+<div class="home-wrapper">
+
+<div class="home-left">
+<h1 class="fade-text">Hi, I'm Rhenalene</h1>
+<p class="fade-text delay1">Welcome to my Personal Portfolio Website</p>
+</div>
+
+<div class="home-img">
+<img src="profile.jpg" alt="Profile Picture">
+</div>
+
+</div>
+</section>
+
+<!-- PROJECTS SECTION -->
+<section id="projects">
+
+<h1 class="project-title">My Projects</h1>
+
+<div class="project-grid">
+
+<div class="project-card" onclick="openModal('modal1')">
+<img src="project1.jpg" alt="Anime Wallpaper ( ICHIGU KURUZAKI)">
+<h3>Anime Wallpaper ( ICHIGU KURUZAKI )</h3>
+</div>
+
+<div class="project-card" onclick="openModal('modal2')">
+<img src="project2.jpg" alt="Reimagined Portraits: A Modern Take on Classics">
+<h3>Reimagined Portraits: A Modern Take on Classics</h3>
+</div>
+
+<div class="project-card" onclick="openModal('modal3')">
+<img src="project3.jpg" alt="Java GUI Development">
+<h3>Java GUI Development </h3>
+</div>
+
+<div class="project-card" onclick="openModal('modal4')">
+<img src="project4.jpg" alt="4WD Smart Robot">
+<h3>4WD Smart Robot</h3>
+</div>
+
+<div class="project-card" onclick="openModal('modal5')">
+<img src="projectdemo.jpg" alt="HealthBridge (Video Pitching)">
+<h3>HealthBridge ( Video Pitching)</h3>
+</div>
+
+</div>
+</section>
+
+<!-- MODALS -->
+<div id="modal1" class="modal">
+<div class="modal-content">
+<span class="close" onclick="closeModal('modal1')">&times;</span>
+<img src="project1.jpg">
+<p>In our multimedia subject, I created and edited an anime wallpaper featuring Ichigo Kurosaki from the anime Bleac.I enhanced the image by adjusting the colors, lighting, and background to make the character stand out more.</p>
+<p> I also applied visual effects and improved the overall composition to make the wallpaper more attractive and high-quality. This project helped me practice basic image editing skills, creativity, and visual design using multimedia tools.</p>
+</div>
+</div>
+
+<div id="modal2" class="modal">
+<div class="modal-content">
+<span class="close" onclick="closeModal('modal2')">&times;</span>
+<img src="project2.jpg">
+<p>For my final project in Art Appreciation, I recreated Afarian Sajedi’s “Chef Offer” using myself as the subject.Inspired by the original, I aimed to capture the same pose, expression, and mood, while maintaining the visual atmosphere that makes the artwork so distinct.</p>
+<p> I added a modern twist by using everyday items I had at home to substitute the original clothing, accessories, and props, keeping the essence of the portrait recognizable while giving it a personal and contemporary touch. This project allowed me to explore how classic artistic ideas can be reinterpreted through creativity and self-expression. </p>
+</div>
+</div>
+
+<div id="modal3" class="modal">
+<div class="modal-content">
+<span class="close" onclick="closeModal('modal3')">&times;</span>
+<img src="project3.jpg">
+<p>Java GUI Development (Swing) This project demonstrates my ability to create graphical user interfaces using Java Swing.I designed a simple user information form that collects a user's name, age, and email. The interface was organized using layout managers such as FlowLayout, GridLayout, and BorderLayout to keep the design clean and structured. </p>
+<p>I also implemented event handling using ActionListener so the program can respond when the Submit button is clicked. When the user submits the form, the program validates the input and displays the entered information using a dialog box.This project helped me understand the basics of GUI components, layout management, and event-driven programming in Java. </p>
+</div>
+</div>
+
+<div id="modal4" class="modal">
+<div class="modal-content">
+<span class="close" onclick="closeModal('modal4')">&times;</span>
+<img src="project4.jpg">
+<p>In this project, we assembled a 4WD Smart Robot Car as part of our Embedded Systems course. The robot is powered by an Arduino microcontroller and uses a 4-wheel drive chassis with DC motors to achieve stable and precise movement. We integrated various components, including an ultrasonic sensor for obstacle detection, an IR receiver and remote control for wireless operation, and Bluetooth connectivity for optional smartphone control.</p>
+<p> The assembly process involved mounting all components securely on the chassis, wiring the motors, sensors, and modules according to the schematic diagram, and programming the Arduino to control the robot’s actions. Through this hands-on project, we learned how to combine hardware and software, troubleshoot code and wiring issues, and ensure all features functioned together seamlessly. </p>
+<p> This project highlights our understanding of embedded systems, robotics, and automation, demonstrating the practical application of programming, electronics, and mechanical integration in a functional smart robot car. </p>
+</div>
+</div>
+
+<div id="modal5" class="modal">
+<div class="modal-content">
+<span class="close" onclick="closeModal('modal5')">&times;</span>
+
+<video controls poster="video-thumbnail.jpg">
+<source src="finalpitch.mp4" type="video/mp4">
+</video>
+
+<p>In our HealthBridge video pitching project, we addressed the critical challenge of unequal access to healthcare in remote and underserved communities in the Philippines. Our team created a comprehensive digital health ecosystem called HealthBridge, designed to connect families, schools, barangay health workers, and local governments to essential medical services.</p>
+<p> The project involved producing a video pitch that highlighted real-life challenges faced by geographically isolated communities, including long travel times to health facilities and preventable illnesses in schools. We showcased how HealthBridge provides telehealth consultations, medicine delivery coordination, AI-assisted health guidance, and offline-capable health tools for barangay health workers. </p>
+<p> Through the video, we emphasized HealthBridge’s innovative features, community partnerships, and sustainable revenue model, demonstrating how technology can bridge healthcare gaps while empowering local communities. </p>
+
+</div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+
+<h1 class="about-title">About Me</h1>
+
+<div class="about-wrapper">
+
+<div class="about-images">
+<img src="about1.jpg" class="about-pic delay1">
+<img src="about2.jpg" class="about-pic delay2">
+<img src="about3.jpg" class="about-pic delay3">
+</div>
+
+<div class="about-content">
+
+<h2 class="fade-text">Hi, I'm Rhenalene Nob 👋</h2>
+
+<p class="fade-text delay1">
+I am an Computer Science student who loves building websites and solving programming problems.
+I enjoy learning new technologies and improving my coding skills.
+</p>
+
+<div class="definition-box fade-text delay2">
+
+<h3>💡 Who Am I?</h3>
+
+<p>
+A passionate learner, future developer, and creative thinker who
+believes technology can turn ideas into reality.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+
+<h1 class="contact-title">Get In Touch </h1>
+
+<div class="contact-container">
+
+<a href="mailto:rhenalene@email.com" class="contact-card">
+<div class="icon">📧</div>
+<h3>Email</h3>
+<p>rhenalene@email.com</p>
+</a>
+
+<a href="tel:09816161909" class="contact-card">
+<div class="icon">📱</div>
+<h3>Phone</h3>
+<p>09816161909</p>
+</a>
+
+<a href="https://facebook.com/Rhenalene Macalalag Nob" target="_blank" class="contact-card">
+<div class="icon">🌐</div>
+<h3>Facebook</h3>
+<p>Rhenalene Macalalag Nob</p>
+</a>
+
+<a href="https://instagram.com/its.nobbyy" target="_blank" class="contact-card">
+<div class="icon">📸</div>
+<h3>Instagram</h3>
+<p>@its.nobbyy</p>
+</a>
+
+</div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
